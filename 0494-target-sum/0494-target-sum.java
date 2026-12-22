@@ -1,17 +1,43 @@
+
 class Solution {
+
+    int count = 0;
+
     public int findTargetSumWays(int[] nums, int target) {
-        return solver(nums, target, 0, 0, 0);
+
+        int sum = 0;
+
+        solver(nums, target, sum, 0);
+
+        return count;
     }
 
-    private int solver(int[] nums, int target, int count, int sum, int i){
-        if(i == nums.length){
-            return (sum == target) ? 1 : 0;
+    private void solver(int[] nums, int target,
+                        int sum, int i) {
+
+        // Base condition
+        if (i == nums.length) {
+            if (sum == target) {
+                count++;
+            }
+            return;
         }
 
-        int count1 = solver(nums, target, count, (sum + nums[i]), i+1);
-        
-        int count2 = solver(nums, target, count, (sum - nums[i]), i+1);
+        // Choice 1: Positive
+        sum += nums[i];
 
-        return (count1 + count2);
+        solver(nums, target, sum, i + 1);
+
+        // Undo positive choice
+        sum -= nums[i];
+
+
+        // Choice 2: Negative
+        sum -= nums[i];
+
+        solver(nums, target, sum, i + 1);
+
+        // Undo negative choice
+        sum += nums[i];
     }
 }
