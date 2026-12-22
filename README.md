@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0119-pascals-triangle-ii) |
+| [0494-target-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0494-target-sum) |
 | [0909-stone-game](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0909-stone-game) |
 ## Array
 |  |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0494-target-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0729-my-calendar-i](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0729-my-calendar-i) |
 | [0733-flood-fill](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0733-flood-fill) |
@@ -302,4 +304,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0733-flood-fill](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0733-flood-fill) |
 | [1396-count-servers-that-communicate](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/1396-count-servers-that-communicate) |
+## Backtracking
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0494-target-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
