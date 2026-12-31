@@ -21,7 +21,7 @@ class Solution {
         helper(s, result, sb, i+1);
         sb.deleteCharAt(i);
 
-        if(!Character.isDigit(c)){
+        if(!(c >= '0' && c <= '9')){
             if(Character.isLowerCase(c)) sb.append(Character.toUpperCase(c));
             else if(Character.isUpperCase(c)) sb.append(Character.toLowerCase(c));
 
