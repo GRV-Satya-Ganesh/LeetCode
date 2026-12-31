@@ -15,14 +15,16 @@ class Solution {
         }
         else if(i == s.length()) return;
 
-        sb.append(s.charAt(i));
+        char c = s.charAt(i);
+
+        sb.append(c);
         helper(s, result, sb, i+1);
         sb.deleteCharAt(i);
 
-        if(!Character.isDigit(s.charAt(i))){
-            if(Character.isLowerCase(s.charAt(i))) sb.append(Character.toUpperCase(s.charAt(i)));
-            else if(Character.isUpperCase(s.charAt(i))) sb.append(Character.toLowerCase(s.charAt(i)));
-            
+        if(!Character.isDigit(c)){
+            if(Character.isLowerCase(c)) sb.append(Character.toUpperCase(c));
+            else if(Character.isUpperCase(c)) sb.append(Character.toLowerCase(c));
+
             helper(s, result, sb, i+1);
             sb.deleteCharAt(i);
         }
