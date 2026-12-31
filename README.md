@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0053-maximum-subarray) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0169-majority-element) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0047-permutations-ii) |
 | [0090-subsets-ii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0216-combination-sum-iii) |
 | [0494-target-sum](https://github.com/GRV-Satya-Ganesh/LeetCode/tree/master/0494-target-sum) |
